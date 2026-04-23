@@ -1,2 +1,2 @@
-# Sistem-Pemesanan-Bioskop-Berbasis-OOP
+Kalkulator Sederhana
 Pemula
